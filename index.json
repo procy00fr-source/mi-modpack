@@ -11,7 +11,7 @@
       "id": "forge-1201",
       "name": "Dinamicas Scarius",
       "description": "",
-      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/a57a2bf64a45b6319b814672fedd15e2a6c61271/forge-1201/fondo.jpg",
+      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/51523285a4b63e53b53c40c752b04b16b9c546b5/forge-1201/fondo.jpg",
       "color": "#f3c63b",
       "version": "1.0.5",
       "minecraft": "1.20.1",
@@ -25,7 +25,7 @@
       "id": "dragonmine",
       "name": "DragonMineZ",
       "description": "Entrena, transfórmate y pelea al estilo Dragon Ball.",
-      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/a57a2bf64a45b6319b814672fedd15e2a6c61271/dragonmine/fondo.jpg",
+      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/51523285a4b63e53b53c40c752b04b16b9c546b5/dragonmine/fondo.jpg",
       "color": "#ff8b1f",
       "version": "1.0.5",
       "minecraft": "1.20.1",
@@ -39,7 +39,7 @@
       "id": "minecraft-rebirth",
       "name": "Minecraft Rebirth",
       "description": "Survival con jefes, magia, dragones y Create.",
-      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/a57a2bf64a45b6319b814672fedd15e2a6c61271/minecraft-rebirth/fondo.jpg",
+      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/51523285a4b63e53b53c40c752b04b16b9c546b5/minecraft-rebirth/fondo.jpg",
       "color": "#7ccf4f",
       "version": "1.0.0",
       "minecraft": "1.20.1",
@@ -48,6 +48,20 @@
         "version": "47.4.10"
       },
       "manifest": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/489b8f20dc36032298e6a90091541566b14500d5/minecraft-rebirth/manifest.json"
+    },
+    {
+      "id": "trivia",
+      "name": "MercTrivia",
+      "description": "Show de trivia: pantalla gigante, atriles con pulsador, público y rueda de efectos.",
+      "background": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/51523285a4b63e53b53c40c752b04b16b9c546b5/trivia/fondo.png",
+      "color": "#b46cff",
+      "version": "1.0.0",
+      "minecraft": "1.21.1",
+      "loader": {
+        "type": "neoforge",
+        "version": "21.1.268"
+      },
+      "manifest": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/261cd49dd7c6ced5959f6f0b6eefb3733ed2e88d/trivia/manifest.json"
     }
   ]
 }
