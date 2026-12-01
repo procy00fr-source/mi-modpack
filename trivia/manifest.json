@@ -1,7 +1,7 @@
 {
   "id": "trivia",
   "name": "MercTrivia",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -9,7 +9,7 @@
   },
   "neoforge": "21.1.268",
   "modsEstrictos": true,
-  "publicado": "2026-12-01T14:14:43.936Z",
+  "publicado": "2026-12-01T14:24:22.033Z",
   "files": [
     {
       "path": "mods/Cellphone-neoforge-1.21.1.jar",
@@ -25,9 +25,9 @@
     },
     {
       "path": "mods/MercTrivia-1.5.0-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/406619201f25ceb8b0422ce2974244748aa16914/trivia/archivos/mods/MercTrivia-1.5.0-neoforge-1.21.1.jar",
-      "sha1": "30c365f59241afea075a7e2f84cffe183501b74d",
-      "size": 1151699
+      "url": "https://raw.githubusercontent.com/procy00fr-source/mi-modpack/d550bcdf3d946da0068ded73442dbb3abf71043a/trivia/archivos/mods/MercTrivia-1.5.0-neoforge-1.21.1.jar",
+      "sha1": "bb7207c76a6ce3db0e424d16884d5f354966ac6b",
+      "size": 1151969
     }
   ]
 }
